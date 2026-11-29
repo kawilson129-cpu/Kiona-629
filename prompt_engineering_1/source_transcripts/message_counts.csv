@@ -1,0 +1,13 @@
+message,role,excerpt,html_turn,html_segment,attachment_refs,text_characters,counted_tokens
+M01,user,1,3,0,1,64,16
+M02,assistant,1,3,1,0,2911,610
+M03,user,1,4,0,0,220,43
+M04,assistant,1,4,3,0,1177,262
+M09,user,2,2,0,0,132,31
+M10,assistant,2,2,1,0,2352,510
+M11,user,2,3,0,1,0,0
+M12,assistant,2,3,1,0,2002,462
+M13,user,2,4,0,1,70,16
+M14,assistant,2,4,1,0,2038,464
+M15,user,3,0,0,0,1903,440
+M16,assistant,3,0,2,0,1708,356

@@ -1,0 +1,14 @@
+# Prompt Engineering 1 · Rubric coverage
+
+| Criterion | Requirement | Evidence | Source | Status |
+| --- | --- | --- | --- | --- |
+| A1 · Tokenization and Data Utilization | Document at least 3,000 tokens, method, input and output counts, and context use | 546 input + 2,664 output = 3,210 estimated. M15–M16 show reuse of the student's outline. | [Counts](source_transcripts/message_counts.csv) · [Report](A1_Tokenization_and_Data_Utilization/report_content.md) | **VERIFIED** using the permitted estimate |
+| A2 · AI Hallucination Management | Identify, verify and correct an authentic AI hallucination | Unsupported claims, program limitations, a counterexample to assistant advice, and a student-reported syntax fix are documented. A confirmed historical hallucination correction is missing. | [M09–M16](source_transcripts/Stay_Data_Stay_Algorithm.md#m09) · [Claim checks](A2_AI_Hallucination_Management/evidence/claim_checks.md) | **PARTIALLY VERIFIED** |
+| A3 · Multimodal AI Task Execution | Show AI completing tasks in two approved domains | Programming troubleshooting and creative composition, with code comparison and original outputs | [M09–M16](source_transcripts/Stay_Data_Stay_Algorithm.md#m09) · [Report](A3_Multimodal_AI_Task_Execution/report_content.md) | **VERIFIED** |
+| A4 · Prompt Design and Iteration | At least three authentic prompts, guided and unguided approaches, adjustments and outcomes | M03, M09, M13 and M15 illustrate context, feedback, and a structured algorithm request. | [Sequence map](A4_Prompt_Design_and_Iteration/evidence/iteration_map.md) | **VERIFIED** |
+| A5 · Text generation | Two authentic generated text instances | Stepwise repository documentation plan and algorithm/interface copy | [M03–M04](source_transcripts/Stay_Data_Stay_Algorithm.md#m03) · [M15–M16](source_transcripts/Stay_Data_Stay_Algorithm.md#m15) | **VERIFIED** |
+| A5 · Image generation | Two attributable AI image-generation instances | No qualifying prompt–output pair in the inspected materials | [Provenance audit](A5_Text_and_Image_Generation/evidence/image_provenance.md) | **MISSING** |
+| A5 · Overall | Complete both workflows | Two verified text outputs, zero verified generated images | [Report](A5_Text_and_Image_Generation/report_content.md) | **PARTIALLY VERIFIED** |
+| A6 · Exported Interaction Documentation | Original interactions, chronology, artifact references and rubric crosswalk | Three saved excerpts in visible order, stable anchors, code cross-reference, and documented gaps | [Cleaned export](source_transcripts/Stay_Data_Stay_Algorithm.md) · [Traceability matrix](A6_Exported_Interaction_Documentation/evidence/traceability_matrix.md) | **VERIFIED** |
+
+**Status definitions.** VERIFIED means the available evidence satisfies the stated requirement. PARTIALLY VERIFIED means part of the evidence is supported. MISSING means the required artifact or interaction is absent.

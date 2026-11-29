@@ -1,0 +1,21 @@
+{
+  "method": "Python re lexical tokenizer (model-token proxy)",
+  "messages": {
+    "user": 6,
+    "assistant": 6
+  },
+  "omitted_messages": [
+    "M05",
+    "M06",
+    "M07",
+    "M08"
+  ],
+  "token_counts": {
+    "user": 546,
+    "assistant": 2664
+  },
+  "total_tokens": 3210,
+  "visible_date_markers": [
+    "2026-06-30T17:46:19.206Z"
+  ]
+}

@@ -1,7 +1,12 @@
 # MEMORY.md
 
 ## Last Updated
-November 28, 2026
+November 29, 2026
+
+## Latest session - Prompt Engineering 1 evidence package
+- Created six report and evidence folders, three course index/coverage files, and a reproducible cleaned export in prompt_engineering_1. Retained five text-bearing student turns, one attachment-only student turn, and six assistant responses across three saved excerpts.
+- Counted 3,210 estimated tokens with a Unicode lexical tokenizer (546 student and 2,664 assistant). Verified A1 with the permitted estimate, A3, A4, and A6. A2 is partial without a historically confirmed hallucination correction. A5 is partial with two text instances and two missing AI-image prompt/output pairs.
+- Checked 132 local links, count consistency, and credential redaction. Original HTML, assets, and application source were preserved. No PDF generation, new package installs, commit, or push.
 
 ## Latest session - UNIX 2 rubric deliverables
 - Completed all four existing unix_2 course rubric assignments with READMEs, reference scripts, actual terminal logs, and COURSE_COMPLETION.md. Used Stay Data Stay documentation, a UNIX 1 safe project note, and two original historical screenshots.
