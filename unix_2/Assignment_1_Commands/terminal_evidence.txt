@@ -1,0 +1,19 @@
+Environment: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+$ bash Assignment_1_Commands/supporting_examples/demo.sh
+$ mkdir review
+$ cp ../../../../unix_1/Assignment_01_Commands/project-note.txt review/project-copy.txt
+$ cmp ../../../../unix_1/Assignment_01_Commands/project-note.txt review/project-copy.txt
+$ TERM=vt100
+$ script -qec 'LESSSECURE=1 LESS= less -FX review/project-copy.txt' /dev/null
+[?1h=Stay Data Stay helps travelers remember where they signed in.
+[K[?1l>$ mv review/project-copy.txt review/checkout-note.txt
+$ test '!' -e review/project-copy.txt
+$ cmp ../../../../unix_1/Assignment_01_Commands/project-note.txt review/checkout-note.txt
+$ rm -- review/checkout-note.txt
+$ test '!' -e review/checkout-note.txt
+$ rmdir -- review
+$ cd ..
+$ rmdir -- ./practice.bBdPxu3Z
+$ printf '%s\n' 'PASS: Directory creation, copy, pager exit, rename and removal verified.'
+PASS: Directory creation, copy, pager exit, rename and removal verified.
+Demonstration exit status: 0

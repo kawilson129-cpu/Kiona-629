@@ -1,0 +1,34 @@
+Environment: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+$ bash Assignment_3_Kernels_and_Shells/supporting_examples/demo.sh
+$ uname -srm
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+$ sed -n 's/^PRETTY_NAME=//p' /etc/os-release
+"Ubuntu 26.04.1 LTS"
+$ cut -d: -f7
+$$ id -u
+$ getent passwd 1000
+/bin/bash
+$ printf 'Inherited SHELL=%s\n' /bin/bash
+Inherited SHELL=/bin/bash
+$ printf 'Starting process: '
+Starting process: $ ps -p 465 -o comm=
+bash
+$ command -v dash
+/usr/bin/dash
+$ dash
+$ printf Child process: 
+Child process: $ ps -p 472 -o comm=
+dash
+$ printf Inherited SHELL in child=%s\n /bin/bash
+Inherited SHELL in child=/bin/bash
+$ ps -p 472 -o comm=
+$ test dash = dash
+$ exit
+$ printf 'Returned process: '
+Returned process: $ ps -p 465 -o comm=
+bash
+$$ ps -p 465 -o comm=
+$ test bash = bash
+$ printf '%s\n' 'PASS: Bash launched Dash and resumed after Dash exited.'
+PASS: Bash launched Dash and resumed after Dash exited.
+Demonstration exit status: 0

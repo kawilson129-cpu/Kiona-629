@@ -1,0 +1,36 @@
+Environment: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+$ bash Assignment_4_Environment/supporting_examples/demo.sh
+$ TERM=dumb
+$ INPUTRC=/dev/null
+$ HISTFILE=/dev/null
+$ script -qec 'stty cols 160; exec bash --noprofile --norc -i' /dev/null
+printf 'Original PS1 = %s\n' "$PS1"
+type sds-note || printf '%s\n' 'Alias is absent in the fresh shell.'
+alias sds-note='cat ../unix_1/Assignment_01_Commands/project-note.txt'
+type sds-note
+sds-note
+PS1='[Stay Data Stay \W]\$ '
+printf 'New PS1 = %s\n' "$PS1"
+pwd
+exit
+bash-5.3$ printf 'Original PS1 = %s\n' "$PS1"
+Original PS1 = \s-\v\$ 
+bash-5.3$ type sds-note || printf '%s\n' 'Alias is absent in the fresh shell.'
+bash: type: sds-note: not found
+Alias is absent in the fresh shell.
+bash-5.3$ alias sds-note='cat ../unix_1/Assignment_01_Commands/project-note.txt'
+bash-5.3$ type sds-note
+sds-note is aliased to `cat ../unix_1/Assignment_01_Commands/project-note.txt'
+bash-5.3$ sds-note
+Stay Data Stay helps travelers remember where they signed in.
+bash-5.3$ PS1='[Stay Data Stay \W]\$ '
+[Stay Data Stay unix_2]$ printf 'New PS1 = %s\n' "$PS1"
+New PS1 = [Stay Data Stay \W]\$ 
+[Stay Data Stay unix_2]$ pwd
+/mnt/c/Users/kawil/Documents/Kiona-629/unix_2
+[Stay Data Stay unix_2]$ exit
+exit
+$ alias sds-note
+$ printf '%s\n' 'PASS: The alias did not carry back to the parent shell.'
+PASS: The alias did not carry back to the parent shell.
+Demonstration exit status: 0

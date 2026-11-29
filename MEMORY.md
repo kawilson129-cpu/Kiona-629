@@ -3,6 +3,11 @@
 ## Last Updated
 November 28, 2026
 
+## Latest session - UNIX 2 rubric deliverables
+- Completed all four existing unix_2 course rubric assignments with READMEs, reference scripts, actual terminal logs, and COURSE_COMPLETION.md. Used Stay Data Stay documentation, a UNIX 1 safe project note, and two original historical screenshots.
+- Ran all demos successfully in Ubuntu 26.04.1 LTS on WSL2. Verified copy and removal on disposable files, pager output, file and option arguments, Bash to Dash and back, and a temporary Bash alias and visible prompt change. No new GUI screenshots; each README explains its capture target.
+- Original coursework and code verified unchanged. No dependency installs, PDF generation, commit, or push.
+
 ## Latest session - UNIX 1 rubric deliverables
 - Created five assignment folders in the existing unix_1 directory with a course index, READMEs, Git Bash traces, and isolated Stay Data Stay practice files. Used original submission metadata and the case study for context.
 - Verified commands, options, arguments, scripted Vim editing, reading, denied and restored writing, and direct script execution. Native UNIX execute-bit transition remains unverified because Git Bash retained the displayed execute bits and WSL access was denied.

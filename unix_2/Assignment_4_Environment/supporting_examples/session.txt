@@ -1,0 +1,9 @@
+printf 'Original PS1 = %s\n' "$PS1"
+type sds-note || printf '%s\n' 'Alias is absent in the fresh shell.'
+alias sds-note='cat ../unix_1/Assignment_01_Commands/project-note.txt'
+type sds-note
+sds-note
+PS1='[Stay Data Stay \W]\$ '
+printf 'New PS1 = %s\n' "$PS1"
+pwd
+exit
