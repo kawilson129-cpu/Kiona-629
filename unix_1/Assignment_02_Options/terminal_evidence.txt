@@ -1,0 +1,13 @@
+$ uname -s
+MINGW64_NT-10.0-26200
+$ options
+$ ls
+terminal_evidence.txt
+$ ls -l
+total 1
+-rw-r--r-- 1 CodexSandboxOffline 197121 78 Nov 28 22:00 terminal_evidence.txt
+$ ls -a
+.
+..
+.practice-note
+terminal_evidence.txt

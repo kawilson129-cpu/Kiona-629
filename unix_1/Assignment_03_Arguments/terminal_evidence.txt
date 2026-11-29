@@ -1,0 +1,17 @@
+$ uname -s
+MINGW64_NT-10.0-26200
+$ arguments
+$ ls ..
+Assignment_01_Commands
+Assignment_02_Options
+Assignment_03_Arguments
+Assignment_04_Text_Editors
+Assignment_05_Permissions
+Screenshot 2026-09-02 at 2.45.10 PM.png
+Screenshot 2026-09-08 at 11.26.15 AM.png
+capture_evidence.sh
+stay_data_stay.py
+$ ls -l ../stay_data_stay.py
+-rw-r--r-- 1 CodexSandboxOffline 197121 26474 Jul 30 14:26 ../stay_data_stay.py
+$ cat ../Assignment_01_Commands/project-note.txt
+Stay Data Stay helps travelers remember where they signed in.

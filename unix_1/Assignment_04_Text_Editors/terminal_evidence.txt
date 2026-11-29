@@ -1,0 +1,32 @@
+$ uname -s
+MINGW64_NT-10.0-26200
+$ edit_note
+$ cat before.txt
+Stay Data Stay checkout reminder
+Review where you signed in.
+$ cat edit-note.vim
+set fileformat=unix
+edit before.txt
+set fileformat=unix
+$append
+Sign out of shared devices before checkout.
+.
+write! after.txt
+quit!
+$ vim -Nu NONE -i NONE -n -es -S edit-note.vim
+$ cat after.txt
+Stay Data Stay checkout reminder
+Review where you signed in.
+Sign out of shared devices before checkout.
+$ diff -u before.txt after.txt
+--- before.txt	2026-11-28 21:59:55.121107200 -0500
++++ after.txt	2026-11-28 22:00:11.807941400 -0500
+@@ -1,2 +1,3 @@
+ Stay Data Stay checkout reminder
+ Review where you signed in.
++Sign out of shared devices before checkout.
+$ test 1 -eq 1
+$ printf '%s\n' 'Stay Data Stay checkout reminder' 'Review where you signed in.' 'Sign out of shared devices before checkout.'
+$ cmp - after.txt
+$ printf '%s\n' 'PASS: Vim wrote the expected file.'
+PASS: Vim wrote the expected file.

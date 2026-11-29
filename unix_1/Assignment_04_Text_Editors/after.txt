@@ -1,0 +1,3 @@
+Stay Data Stay checkout reminder
+Review where you signed in.
+Sign out of shared devices before checkout.

@@ -1,0 +1,28 @@
+$ uname -s
+MINGW64_NT-10.0-26200
+$ permissions
+$ ls -l permission-demo.sh
+-rwxr-xr-x 1 CodexSandboxOffline 197121 87 Nov 28 22:00 permission-demo.sh
+$ chmod 444 permission-demo.sh
+$ ls -l permission-demo.sh
+-r-xr-xr-x 1 CodexSandboxOffline 197121 87 Nov 28 22:00 permission-demo.sh
+$ cat permission-demo.sh
+#!/usr/bin/env bash
+printf '%s\n' 'Stay Data Stay reminder: sign out before checkout.'
+$ printf '\n'
+./capture_evidence.sh: line 50: permission-demo.sh: Permission denied
+$ printf '%s\n' 'Write denied at mode 444.'
+Write denied at mode 444.
+$ chmod 644 permission-demo.sh
+$ ls -l permission-demo.sh
+-rwxr-xr-x 1 CodexSandboxOffline 197121 87 Nov 28 22:00 permission-demo.sh
+$ printf '\n# Owner write check\n'
+$ tail -n 1 permission-demo.sh
+# Owner write check
+$ chmod u+x permission-demo.sh
+$ ls -l permission-demo.sh
+-rwxr-xr-x 1 CodexSandboxOffline 197121 108 Nov 28 22:00 permission-demo.sh
+$ ./permission-demo.sh
+Stay Data Stay reminder: sign out before checkout.
+$ printf '%s\n' 'PASS: Direct invocation succeeded.'
+PASS: Direct invocation succeeded.

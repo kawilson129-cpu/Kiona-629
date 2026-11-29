@@ -1,0 +1,15 @@
+$ uname -s
+MINGW64_NT-10.0-26200
+$ commands
+$ pwd
+/c/Users/kawil/Documents/Kiona-629/unix_1/Assignment_01_Commands
+$ ls
+project-note.txt
+terminal_evidence.txt
+$ ls ../stay_data_stay.py
+../stay_data_stay.py
+$ cat project-note.txt
+Stay Data Stay helps travelers remember where they signed in.
+$ touch command-marker.txt
+$ wc -c command-marker.txt
+0 command-marker.txt

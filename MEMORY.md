@@ -1,7 +1,12 @@
 # MEMORY.md
 
 ## Last Updated
-November 18, 2026
+November 28, 2026
+
+## Latest session - UNIX 1 rubric deliverables
+- Created five assignment folders in the existing unix_1 directory with a course index, READMEs, Git Bash traces, and isolated Stay Data Stay practice files. Used original submission metadata and the case study for context.
+- Verified commands, options, arguments, scripted Vim editing, reading, denied and restored writing, and direct script execution. Native UNIX execute-bit transition remains unverified because Git Bash retained the displayed execute bits and WSL access was denied.
+- Original coursework and application code were untouched. No dependency installs, commit, or push.
 
 ## Latest session - AI API Integration 1 report finalization
 - Reviewed/linked supplied one-page Item 2 and Item 4 PDFs unchanged; created matching two-page Item 3 report and lifecycle notes in existing ai_api_intergration_1/AAI 1 Assignment 3/.
